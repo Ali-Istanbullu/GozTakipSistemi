@@ -1,0 +1,18 @@
+# Driver Monitoring System 🚘👁️
+
+A robust, AI-powered desktop application that actively tracks driver eyes using 3D Spatial Landmark mappings to detect sleep and distraction in real-time.
+
+## Key Features
+- **Sleep & Distraction Alerts:** Triggers acoustic warnings if the driver falls asleep or leaves the camera frame.
+- **Hardware Sync:** Supports pushing Serial (`pyserial`) triggers to an external Arduino (e.g. vibrating seat) for critical interventions.
+- **Trip Scoreboard:** Analyzes the session duration and infractions to compute an end-of-trip vigilance score out of 100.
+- **No Setup Required:** Fully bundled desktop application.
+
+## How to Use
+1. Go to the **Releases** tab on this GitHub page.
+2. Download `DriverTracker_v1.0.zip` and extract the folder.
+3. Simply launch **`DriverTracker.exe`**.
+4. Select your preferred camera & hardware, and press **Initiate Tracking Session**!
+
+---
+*Created for secure fleet operations and end-user driver safety.*
